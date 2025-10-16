@@ -8,8 +8,8 @@ import Control.Monad.IO.Class (liftIO)
 import Data.Foldable (for_)
 import Data.Text (Text)
 import qualified Data.Text.Lazy as LT
-import Database.PostgreSQL.Simple
-import Database.PostgreSQL.Simple.ToField
+import Database.PostgreSQL.Simple (Connection (..), Only (..), ConnectInfo (..), close, connect, defaultConnectInfo, execute_, query, query_)
+import Database.PostgreSQL.Simple.ToField (ToField)
 import GHC.Generics (Generic)
 import Network.HTTP.Types (status404)
 import Text.Blaze.Html.Renderer.Text (renderHtml)
